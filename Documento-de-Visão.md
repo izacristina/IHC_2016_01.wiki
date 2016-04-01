@@ -1,0 +1,58 @@
+### Documento de Visão
+
+### 1. Introdução
+
+**1.1 Objetivos**
+
+**1.2 Visão geral da solução**
+
+| Resumo do problema e da solução |            |
+| ------------------------------- | ---------- |
+| **O problema da**               |            |
+| **Afeta**                       |            |
+| **Cujo impacto é**              |            |
+| **Uma boa solução seria**       |            |
+
+### 2. Descrição do usuário
+
+**2.1 Usuário**
+
+| Tipo                            | Descrição/Responsabilidade            |
+| ------------------------------- | ------------------------------------- |
+|                                 |                                       |
+
+**2.2 Principais Necessidades do Usuário**
+
+| Necessidade | Problemas | Solução Atual | Solução Proposta |
+| ----------- | --------- | ------------- | ---------------- |
+|             |           |               |                  |
+
+**2.3 Ambiente do Usuário** 
+
+**2.4 Alternativas e Competição** 
+ 
+### 3. Envolvidos
+
+| Nome        | Descrição | Principais Responsabilidades     | 
+| ----------- | --------- | -------------------------------- |
+|             |           |                                  |
+
+### 4. Visão Geral do Produto
+
+**4.1 Perspectiva do Produto** 
+
+**4.2 Declaração de Posição do Produto**
+
+| Posição do Produto |            |
+| ------------------------------- | 
+| Para               |            |
+| Que                |            |
+| O                  |            |
+| Que                |            |
+| Ao contrário       |            |
+| Nosso Produto      |            |
+
+**4.3 Recursos do Produto**
+
+### 5. Requisitos Não-Funcionais
+
