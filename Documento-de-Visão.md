@@ -44,7 +44,7 @@
 **4.2 Declaração de Posição do Produto**
 
 | Posição do Produto |            |
-| ------------------------------- | 
+| ------------------ | ---------- | 
 | Para               |            |
 | Que                |            |
 | O                  |            |
