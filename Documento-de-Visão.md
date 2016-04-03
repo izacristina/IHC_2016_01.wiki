@@ -3,7 +3,7 @@
 ### 1. Introdução
 
 **1.1 Objetivos**
-
+     O propósito deste documento é estabelecer uma visão geral sobre o sistema cesgama que é um site cujo proposito é quantificar interessados em assistir a palestra ministrado pelo congresso de engenharia de software - CES no dia 7 de abril de 2015.
 **1.2 Visão geral da solução**
 
 | Resumo do problema e da solução |            |
