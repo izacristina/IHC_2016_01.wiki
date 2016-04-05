@@ -2,11 +2,11 @@
 
 ### 1. Introdução
 
-   O propósito deste documento é estabelecer uma visão geral sobre o sistema cesgama que é um site cujo proposito é efetuar o registro de interessados em assistir e palestrar no Congresso de Engenharia de Software - CES no dia 7 de abril de 2015, na Faculdade do Gama da Universidade de Brasília, a fim de avaliar o interesse do público da mesma, além de gerar certificados para os participantes cadastrados.
+O propósito deste documento é estabelecer uma visão geral sobre o sistema cesgama que é um site cujo proposito é efetuar o registro de interessados em assistir e palestrar no Congresso de Engenharia de Software - CES no dia 7 de abril de 2015, na Faculdade do Gama da Universidade de Brasília, a fim de avaliar o interesse do público da mesma, além de gerar certificados para os participantes cadastrados.
 
 **1.1 Objetivos**
 
-    Esse documento define em alto nível as necessidades dos usuários, os principais envolvidos no projeto e as características gerais do sistema que são necessárias para os usuários.
+Esse documento define em alto nível as necessidades dos usuários, os principais envolvidos no projeto e as características gerais do sistema que são necessárias para os usuários.
 
 **1.2 Visão geral da solução**
 
