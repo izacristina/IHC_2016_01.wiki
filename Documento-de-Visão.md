@@ -2,10 +2,11 @@
 
 ### 1. Introdução
 
-       O propósito deste documento é estabelecer uma visão geral sobre o sistema cesgama que é um site cujo proposito é quantificar interessados em assistir a palestra ministrado pelo congresso de engenharia de software - CES no dia 7 de abril de 2015.
+   O propósito deste documento é estabelecer uma visão geral sobre o sistema cesgama que é um site cujo proposito é efetuar o registro de interessados em assistir e palestrar no Congresso de Engenharia de Software - CES no dia 7 de abril de 2015, na Faculdade do Gama da Universidade de Brasília, a fim de avaliar o interesse do público da mesma, além de gerar certificados para os participantes cadastrados.
 
 **1.1 Objetivos**
-  
+
+    Esse documento define em alto nível as necessidades dos usuários, os principais envolvidos no projeto e as características gerais do sistema que são necessárias para os usuários.
 
 **1.2 Visão geral da solução**
 
@@ -20,15 +21,17 @@
 
 **2.1 Usuário**
 
-| Tipo                            | Descrição/Responsabilidade            |
-| ------------------------------- | ------------------------------------- |
-|                                 |                                       |
+| Tipo                               | Descrição/Responsabilidade            |
+| ---------------------------------- | ------------------------------------- |
+| Palestrante                        |                                       |
+| Interessado em assistir a palestra |                                       |
 
 **2.2 Principais Necessidades do Usuário**
 
-| Necessidade | Problemas | Solução Atual | Solução Proposta |
-| ----------- | --------- | ------------- | ---------------- |
-|             |           |               |                  |
+| Necessidade                                                    | Problemas | Solução Atual | Solução Proposta |
+| -------------------------------------------------------------- | --------- | ------------- | ---------------- |
+| O usuário deseja obter certificado pela participação no evento |           |               |                  |
+| O usuário deseja avaliar o interesse do público sobre a tarefa |           |               |                  |
 
 **2.3 Ambiente do Usuário** 
 
@@ -46,14 +49,14 @@
 
 **4.2 Declaração de Posição do Produto**
 
-| Posição do Produto |            |
-| ------------------ | ---------- | 
-| Para               |            |
-| Que                |            |
-| O                  |            |
-| Que                |            |
-| Ao contrário       |            |
-| Nosso Produto      |            |
+| Posição do Produto |                                                             |
+| ------------------ | ----------------------------------------------------------- | 
+| Para               | Funcionários e alunos da Faculdade do Gama (UnB)            |
+| Que                | Tenham interesse em assistir ou ser palestrante no CES-Gama |
+| O                  |                                                             |
+| Que                |                                                             |
+| Ao contrário       |                                                             |
+| Nosso Produto      |                                                             |
 
 **4.3 Recursos do Produto**
 
