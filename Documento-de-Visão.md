@@ -53,6 +53,8 @@ Como a maior parte dos usuários do público alvo utilizam computadores para ace
 
 **4.1 Perspectiva do Produto** 
 
+Espera-se que a aplicação facilite a geração de certificados online e dê maior precisão à contagem de pessoas interessadas em participar do evento.
+
 **4.2 Declaração de Posição do Produto**
 
 | Posição do Produto |                                                             |
