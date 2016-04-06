@@ -40,9 +40,11 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
  
 ### 3. Envolvidos
 
-| Nome        | Descrição | Principais Responsabilidades     | 
-| ----------- | --------- | -------------------------------- |
-|             |           |                                  |
+| Nome                        | Descrição                                    | Principais Responsabilidades | 
+| --------------------------- | -------------------------------------------- | -------------------------------- |
+| Igor Ribeiro Barbosa Duarte | Membro da equipe de desenvolvimento          |                                  |
+| Izabela Cristina Cardozo    | Membro da equipe de desenvolvimento          |                                  |
+| Julliana Almeida            | Membro da equipe de desenvolvimento          |                                  |
 
 ### 4. Visão Geral do Produto
 
