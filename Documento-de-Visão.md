@@ -28,10 +28,10 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 **2.2 Principais Necessidades do Usuário**
 
-| Necessidade                                                    | Problemas | Solução Atual | Solução Proposta |
-| -------------------------------------------------------------- | --------- | ------------- | ---------------- |
-| O usuário deseja obter certificado pela participação no evento |           |               |                  |
-| O usuário deseja avaliar o interesse do público sobre a tarefa |           |               |                  |
+| Necessidade                                                      | Problemas | Solução Atual | Solução Proposta |
+| ---------------------------------------------------------------- | --------- | ------------- | ---------------- |
+| O usuário deseja obter certificado pela participação no evento   |           |               |                  |
+| O usuário deseja avaliar o interesse do público sobre a palestra |           |               |                  |
 
 **2.3 Ambiente do Usuário** 
 
