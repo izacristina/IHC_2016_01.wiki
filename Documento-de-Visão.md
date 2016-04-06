@@ -53,8 +53,8 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 | ------------------ | ----------------------------------------------------------- | 
 | Para               | Funcionários e alunos da Faculdade do Gama (UnB)            |
 | Que                | Tenham interesse em assistir ou ser palestrante no CES-Gama |
-| O                  |                                                             |
-| Que                |                                                             |
+| O                  | Site CESGAMA                                                |
+| Que                | Permite o registro de palestrantes e interessados em assistir a palestra, além de gerar o certificado de participação para os mesmo |
 | Ao contrário       |                                                             |
 | Nosso Produto      |                                                             |
 
