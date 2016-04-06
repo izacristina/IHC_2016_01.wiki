@@ -88,6 +88,7 @@ Espera-se que a aplicação facilite a geração de certificados online e dê ma
        5.1.5 O sistema deve ser eficiente no uso.
        5.1.6 O sistema deve ser seguro no uso.
        5.1.7 O sistema deve ser de boa utilidade.
+       5.1.8 O sistema deve auxiliar o usuário na realização da tarefa.
 
        Em caso de erros, devem ser apresentadas mensagens informando ao usuário.
 
