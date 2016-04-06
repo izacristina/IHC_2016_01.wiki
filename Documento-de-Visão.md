@@ -42,9 +42,9 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 | Nome                        | Descrição                                    | Principais Responsabilidades | 
 | --------------------------- | -------------------------------------------- | -------------------------------- |
-| Igor Ribeiro Barbosa Duarte | Membro da equipe de desenvolvimento          |                                  |
-| Izabela Cristina Cardozo    | Membro da equipe de desenvolvimento          |                                  |
-| Julliana Almeida            | Membro da equipe de desenvolvimento          |                                  |
+| Igor Ribeiro Barbosa Duarte | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
+| Izabela Cristina Cardozo    | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
+| Julliana Almeida            | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
 
 ### 4. Visão Geral do Produto
 
