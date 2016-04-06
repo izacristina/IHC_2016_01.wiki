@@ -35,6 +35,11 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 | O usuário deseja avaliar o interesse do público sobre a palestra | Não possuir um recurso automatizado e preciso para avaliar o interesse do público sobre a palestra | Fazer mini-eventos e posts em grupos no facebook perguntando quem tem interesse em participar das palestras | Contabilizar automaticamente a quantidade de interessados em participar das palestras |
 
 **2.3 Ambiente do Usuário** 
+
+Como foi solicitada  nos requisitos a ferramenta Wix, e a maior parte dos usuários utilizam computadores para acessar a internet, o sistema será desenvolvido para plataforma web. Entretanto, como grande parte dos usuários também utiliza dispositivos móveis, o design do site deverá ser responsivo.
+
+Como a maior parte dos usuários do público alvo utilizam computadores para acessar a internet e como foi solicitada  nos requisitos a ferramenta Wix, que é um ferramenta online
+
  
 ### 3. Envolvidos
 
@@ -67,4 +72,3 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 * Contagem de registro
 
 ### 5. Requisitos Não-Funcionais
-
