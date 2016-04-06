@@ -105,6 +105,5 @@ O suporte ao sistema é feito pela ferramenta wix. O mesmo ainda deverá ter ace
 
 Para acessar o sistema basta digitar o site requerido na url e esperar poucos segundos o mesmo carregar. Além disso, qualquer pessoa pode  acessar o site porém o público alvo são estudantes de engenharia que tenham interesse em assistir o congresso de engenharia de software.
 
-Metas de usabilidade
-O sistema 
+
 
