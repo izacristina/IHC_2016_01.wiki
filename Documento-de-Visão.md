@@ -63,5 +63,10 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 **4.3 Recursos do Produto**
 
+* Registro de palestrantes
+* Registro de interessados
+* Geração de certificados
+* Contagem de registro
+
 ### 5. Requisitos Não-Funcionais
 
