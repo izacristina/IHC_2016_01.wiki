@@ -46,8 +46,9 @@ Como a maior parte dos usuários do público alvo utilizam computadores para ace
 | Nome                        | Descrição                                    | Principais Responsabilidades | 
 | --------------------------- | -------------------------------------------- | -------------------------------- |
 | Igor Ribeiro Barbosa Duarte | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
-| Izabela Cristina Cardozo    | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
+| Izabela Cristina Cardoso    | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
 | Julliana Almeida            | Membro da equipe de desenvolvimento          | Executar um projeto desenvolvendo a documentação e o software |
+| Usuários                | Pessoas que irão utilizar a aplicação          |  |
 
 ### 4. Visão Geral do Produto
 
