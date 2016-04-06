@@ -81,8 +81,15 @@ Espera-se que a aplicação facilite a geração de certificados online e dê ma
 
  **5.1 Usabilidade**
 
-O site deve ser fácil de usar, exigindo pouco tempo de usuário para realizar  todas as ações necessárias com o mínimo de esforço,além disso tem sua utilização é fácil de ser memorizada. 
-Em caso de erros, s apresentadas mensagens informando ao usuário.
+       5.1.1 O sistema deve ser fácil de usar, exigindo pouco tempo de usuário para realizar suas ações.
+       5.1.2 O sistema deve exigir o mínimo de esforço do usuário.
+       5.1.3 O sistema deve ser fácil de lembrar como usar.
+       5.1.4 O sistema deve ser fácil de entender.
+       5.1.5 O sistema deve ser eficiente no uso.
+       5.1.6 O sistema deve ser seguro no uso.
+       5.1.7 O sistema deve ser de boa utilidade.
+
+       Em caso de erros, devem ser apresentadas mensagens informando ao usuário.
 
  **5.2 Confiabilidade**
 
@@ -98,4 +105,6 @@ O suporte ao sistema é feito pela ferramenta wix. O mesmo ainda deverá ter ace
 
 Para acessar o sistema basta digitar o site requerido na url e esperar poucos segundos o mesmo carregar. Além disso, qualquer pessoa pode  acessar o site porém o público alvo são estudantes de engenharia que tenham interesse em assistir o congresso de engenharia de software.
 
+Metas de usabilidade
+O sistema 
 
