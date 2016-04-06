@@ -12,10 +12,10 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 | Resumo do problema e da solução |            |
 | ------------------------------- | ---------- |
-| **O problema da**               |            |
-| **Afeta**                       |            |
-| **Cujo impacto é**              |            |
-| **Uma boa solução seria**       |            |
+| **O problema da**               | falta de uma ferramenta que integre o registro de usuários interessados em participar das palestras e a produção de certificação para os mesmos |
+| **Afeta**                       | organizadores, palestrantes e interessados nos eventos |
+| **Cujo impacto é**              | a dificuldade em avaliar o interesso do público no evento e gerar os certificados de forma automática |
+| **Uma boa solução seria**       |um software que registre os palestrantes e interessados em participar das palestras e gere os certificados de forma automática|
 
 ### 2. Descrição do usuário
 
