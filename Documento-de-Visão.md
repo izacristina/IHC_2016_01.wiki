@@ -56,8 +56,8 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 | Que                | Tenham interesse em assistir ou ser palestrante no CES-Gama |
 | O                  | Site CESGAMA                                                |
 | Que                | Permite o registro de palestrantes e interessados em assistir a palestra, além de gerar o certificado de participação para os mesmo |
-| Ao contrário       |                                                             |
-| Nosso Produto      |                                                             |
+| Ao contrário       | Da execução das tarefas de forma manual que demanda muito tempo e das formas de avaliar o interesse do público imprecisamente |
+| Nosso Produto      | Permite que o certificado seja gerado de forma automática e que seja realizada a contagem de pessoas interessadas, ou seja, torna isso quantificável |
 
 **4.3 Recursos do Produto**
 
