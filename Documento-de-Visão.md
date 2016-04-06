@@ -77,3 +77,11 @@ Espera-se que a aplicação facilite a geração de certificados online e dê ma
 * Contagem de registro
 
 ### 5. Requisitos Não-Funcionais
+
+5.1 Usabilidade
+O site deve ser fácil de usar, exigindo pouco tempo de usuário para realizar  todas as ações necessárias com o mínimo de esforço,além disso tem sua utilização é fácil de ser memorizada. 
+Em caso de erros, s apresentadas mensagens informando ao usuário.
+
+5.2 Confiabilidade
+O site funcionará 24 horas por dia, sete dias por semana. 
+
