@@ -35,8 +35,6 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 | O usuário deseja avaliar o interesse do público sobre a palestra | Não possuir um recurso automatizado e preciso para avaliar o interesse do público sobre a palestra | Fazer mini-eventos e posts em grupos no facebook perguntando quem tem interesse em participar das palestras | Contabilizar automaticamente a quantidade de interessados em participar das palestras |
 
 **2.3 Ambiente do Usuário** 
-
-**2.4 Alternativas e Competição** 
  
 ### 3. Envolvidos
 
