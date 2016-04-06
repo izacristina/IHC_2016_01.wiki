@@ -19,6 +19,8 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 ### 2. Descrição do usuário
 
+Como o Congresso em Engenharia de Software acontecerá na Faculdade do Gama, da Universidade de Brasília, e é criado e voltado principalmente para alunos, professores e funcionários da Unb-Gama, o público-alvo considerado foi justamente as pessoas que compõem esse grupo.
+
 **2.1 Usuário**
 
 | Tipo                               | Descrição/Responsabilidade            |
