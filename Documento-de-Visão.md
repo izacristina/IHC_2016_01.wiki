@@ -23,15 +23,16 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 | Tipo                               | Descrição/Responsabilidade            |
 | ---------------------------------- | ------------------------------------- |
-| Palestrante                        |                                       |
-| Interessado em assistir a palestra |                                       |
+| Palestrante                        | Funcionários ou estudantes do Gama que possuam interesse em palestrar no evento |
+| Interessado em assistir a palestra | Alunos da FGA com interesse em assistir alguma palestra do evento |
+| Organizador do evento | Avaliar o interesse do público da FGA em relação às palestras |
 
 **2.2 Principais Necessidades do Usuário**
 
 | Necessidade                                                      | Problemas | Solução Atual | Solução Proposta |
 | ---------------------------------------------------------------- | --------- | ------------- | ---------------- |
-| O usuário deseja obter certificado pela participação no evento   |           |               |                  |
-| O usuário deseja avaliar o interesse do público sobre a palestra |           |               |                  |
+| O usuário deseja obter certificado pela participação no evento   | Não possuir um recurso automatizado para geração dos certificados de participação no evento | Recolher dados e assinar manualmente todos os certificados | Recolher dados e assinar automaticamente todos os certificados |
+| O usuário deseja avaliar o interesse do público sobre a palestra | Não possuir um recurso automatizado e preciso para avaliar o interesse do público sobre a palestra | Fazer mini-eventos e posts em grupos no facebook perguntando quem tem interesse em participar das palestras | Contabilizar automaticamente a quantidade de interessados em participar das palestras |
 
 **2.3 Ambiente do Usuário** 
 
