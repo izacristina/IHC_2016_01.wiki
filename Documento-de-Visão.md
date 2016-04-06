@@ -78,18 +78,18 @@ Espera-se que a aplicação facilite a geração de certificados online e dê ma
 
 # **5. Requisitos Não-Funcionais**
 
-# **5.1 Usabilidade**
+ **5.1 Usabilidade**
 O site deve ser fácil de usar, exigindo pouco tempo de usuário para realizar  todas as ações necessárias com o mínimo de esforço,além disso tem sua utilização é fácil de ser memorizada. 
 Em caso de erros, s apresentadas mensagens informando ao usuário.
 
-# **5.2 Confiabilidade**
+ **5.2 Confiabilidade**
 O site funcionará 24 horas por dia, sete dias por semana. Além disso as informações são baseadas em palestrantes do congresso.
 
-# **5.3 Suportabilidade**
+ **5.3 Suportabilidade**
 
 O suporte ao sistema é feito pela ferramenta wix. O mesmo ainda deverá ter acesso à internet para visualizar informações do CES -congresso de engenharia de software.
 
-# **5.4 Acesso**
+ **5.4 Acesso**
 
 Para acessar o sistema basta digitar o site requerido na url e esperar poucos segundos o mesmo carregar. Além disso, qualquer pessoa pode  acessar o site porém o público alvo são estudantes de engenharia que tenham interesse em assistir o congresso de engenharia de software.
 
