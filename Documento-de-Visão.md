@@ -98,7 +98,7 @@ O site funcionará 24 horas por dia, sete dias por semana. Além disso as inform
  **5.3 Suportabilidade**
 
 
-O suporte ao sistema é feito pela ferramenta wix. O mesmo ainda deverá ter acesso à internet para visualizar informações do CES -congresso de engenharia de software.
+O suporte ao sistema deve ser feito pela ferramenta wix. O mesmo ainda deverá ter acesso à internet para visualizar informações do CES -congresso de engenharia de software.
 
  **5.4 Acesso**
 
